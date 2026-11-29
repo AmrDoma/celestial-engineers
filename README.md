@@ -1,48 +1,32 @@
-# Celestial Engineers - Exoplanet Visualization
+# Celestial Engineers
 
-This project visualizes exoplanets and stars using Three.js. It includes functionalities to interact with the stars and take screenshots of the scene.
+An interactive 3D exoplanet night-sky explorer built for the NASA Space Apps Challenge that renders real surrounding star fields from the ESA Gaia DR3 catalog and lets users draw custom constellations.
 
 ## Features
 
-- 3D visualization of exoplanets and stars
-- Interactive tooltips displaying star information
-- Screenshot functionality to capture and download the scene as a PNG
+- [x] Browse and search 100 discovered NASA exoplanets with orbital and mass metadata
+- [x] Query and project real 3D star fields around each exoplanet via ESA Gaia DR3
+- [x] Interactive star hover tooltips showing Gaia ID, magnitude, and celestial coordinates
+- [x] Click stars to draw, name, highlight, save (JSON), and reload custom constellations
+- [x] Orbit camera, first-person Free Look mode, and PNG sky screenshot export
 
-## Setup Instructions
+## Preview GIF
 
-### Prerequisites
+![Animated Demo](./docs/preview.gif)
 
-- Node.js (v14 or higher)
-- npm (v6 or higher)
+## Main Technologies Used
 
-### Installation
+- React
+- Three.js
+- Node.js / Express
+- Tailwind CSS & Bootstrap
+- ESA Gaia DR3 TAP API
 
-1. Clone the repository:
-    ```bash
-    git clone https://github.com/your-username/celestial-engineers.git
-    cd celestial-engineers
-    ```
-2. Install the dependencies:
-    ```bash
-    npm install
-    ```
+## Team Members
 
-### Running the Project
-
-1. Start the development server:
-    ```bash
-    npm start
-    ```
-
-2. Open your browser and navigate to `http://localhost:3000` to view the application.
-
-### Screenshot Functionality
-
-- Click the "Take Screenshot" button to capture the current scene and download it as a PNG file.
-
-## Project Structure
-
-- `src/`: Contains the source code for the project.
-  - `App.jsx`: Main application file.
-  - `index.js`: Entry point for the React application.
-- `public/`: Contains the public assets and the HTML template.
+| Name |
+| --- |
+| Amr Doma |
+| Hamza Elghonemy |
+| Marwan Emam |
+| A-Aref |
